@@ -1,3 +1,5 @@
+** GETDATE(),  DATEDIFF(),  ISNULL()**
+
 
 #### 3. `07-certification.md`
 ```markdown
